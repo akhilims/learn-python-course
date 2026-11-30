@@ -11,4 +11,5 @@ lxml
 beautifulsoup4
 plotly
 streamlit
+duckdb
 ipykernel  # runs the notebooks in VS Code

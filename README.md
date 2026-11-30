@@ -130,8 +130,9 @@ Each lesson has its own folder with the code shown in the video: the notebook (`
 | 11.3 | Python Course 11.3 SQL JOIN with ON (Part 1); LEFT JOIN and the missing ON mistake (Part 2) | [open folder](Module%2011%20-%20SQL%20for%20Analysts/Python_Course_11_3__SQL_JOIN_on_Real_Power_Data__Part_1_of_2) |
 | 11.4 | Python Course 11.4 SQL window functions - WITH (CTE), RANK and LAG | [open folder](Module%2011%20-%20SQL%20for%20Analysts/Python_Course_11_4__SQL_WITH__RANK_and_LAG) |
 | 11.5 | Python Course 11.5 DuckDB - SQL on CSV and Parquet files | [open folder](Module%2011%20-%20SQL%20for%20Analysts/Python_Course_11_5__DuckDB_on_CSV_and_Parquet) |
+| 11.6 | Python Course 11.6 Mini project: SQL Insights - DuckDB helper functions one() and total() (Part 1); share() and top() (Part 2); ten business questions saved to insights.csv (Part 3); a Streamlit dashboard of the answers (Part 4) | [open folder](Module%2011%20-%20SQL%20for%20Analysts/Python_Course_11_6__SQL_Insights__Part_1_of_4) |
 
-11.2, 11.3 and 11.4 include `power.db` as it is at the START of that lesson, so each folder runs on its own; 11.1 builds it from `generation.csv`. `generation.parquet` is made by the 11.5 code.
+11.2, 11.3 and 11.4 include `power.db` as it is at the START of that lesson, so each folder runs on its own; 11.1 builds it from `generation.csv`. `generation.parquet` is made by the 11.5 code. In 11.6, `insights.py` answers ten questions from `generation.csv` with DuckDB and writes `insights.csv`; `dashboard.py` shows them with Streamlit.
 
 ## The full course path
 Lessons are added module by module, in order:
@@ -146,7 +147,7 @@ Lessons are added module by module, in order:
 8. Module 8 - Clean Python (done)
 9. Module 9 - Data work (done)
 10. Module 10 - Web, APIs and Dashboards (done)
-11. Module 11 - SQL for Analysts (11.1-11.5 here, 11.6 coming)
+11. Module 11 - SQL for Analysts (done)
 12. Module 12 - Advanced Python language
 13. Module 13 - Concurrency and speed
 14. Module 14 - Databases
