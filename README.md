@@ -134,6 +134,15 @@ Each lesson has its own folder with the code shown in the video: the notebook (`
 
 11.2, 11.3 and 11.4 include `power.db` as it is at the START of that lesson, so each folder runs on its own; 11.1 builds it from `generation.csv`. `generation.parquet` is made by the 11.5 code. In 11.6, `insights.py` answers ten questions from `generation.csv` with DuckDB and writes `insights.csv`; `dashboard.py` shows them with Streamlit.
 
+## Module 12 - Data at scale and automation
+
+| Lesson | Topic | Code |
+|---|---|---|
+| 12.1 | Python Course 12.1 Big files in Python - Parquet vs CSV (Part 1); memory, categories and chunks (Part 2) | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_1__Parquet_vs_CSV) |
+| 12.2 | Python Course 12.2 Polars, the fast DataFrame - with_columns, lazy queries and narwhals | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_2__Polars__the_Fast_Table) |
+
+Both lessons use one data file: unzip `rides_may.zip` (in the Module 12 folder) into the lesson folder. Powered by TfL Open Data.
+
 ## The full course path
 Lessons are added module by module, in order:
 
