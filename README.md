@@ -138,10 +138,11 @@ Each lesson has its own folder with the code shown in the video: the notebook (`
 
 | Lesson | Topic | Code |
 |---|---|---|
-| 12.1 | Python Course 12.1 Big files in Python - Parquet vs CSV (Part 1); memory, categories and chunks (Part 2) | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_1__Parquet_vs_CSV) |
-| 12.2 | Python Course 12.2 Polars, the fast DataFrame - with_columns, lazy queries and narwhals | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_2__Polars__the_Fast_Table) |
+| 12.1 | Python Course 12.1 Big files in Python - Parquet vs CSV (Part 1); memory, categories and chunks (Part 2) | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_1__Parquet_vs_CSV__Part_1_of_2) |
+| 12.2 | Python Course 12.2 Polars, the fast DataFrame - with_columns, lazy queries and narwhals | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_2__Polars__the_Fast_Table_in_Python) |
+| 12.3 | Python Course 12.3 Text and dates in pandas - messy station names and rapidfuzz (Part 1); ride times as text to minutes (Part 2); dates, time zones and resample (Part 3) | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_3__Messy_Names__Part_1_of_3) |
 
-Both lessons use one data file: unzip `rides_may.zip` (in the Module 12 folder) into the lesson folder. Powered by TfL Open Data.
+Lessons 12.1 to 12.3 use one data file: unzip `rides_may.zip` (in the Module 12 folder) into the lesson folder. Powered by TfL Open Data.
 
 ## The full course path
 Lessons are added module by module, in order:

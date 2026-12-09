@@ -15,4 +15,5 @@ duckdb
 pyarrow
 polars
 narwhals
+rapidfuzz
 ipykernel  # runs the notebooks in VS Code
