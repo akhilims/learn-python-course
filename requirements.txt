@@ -16,4 +16,6 @@ pyarrow
 polars
 narwhals
 rapidfuzz
+httpx
+aiolimiter
 ipykernel  # runs the notebooks in VS Code
