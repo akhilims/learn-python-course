@@ -6,7 +6,12 @@ The code of this lesson, exactly as typed and run in the video (a lesson in 3 pa
 
 - `Asking_stations_politely.ipynb`: Asking stations politely (the same cells as a plain script: `Asking_stations_politely.py`)
 - `Asyncio_Basics.ipynb`: Asyncio Basics (the same cells as a plain script: `Asyncio_Basics.py`)
+- `Asyncio_Basics__a_speed_limit_and_a_timeout.ipynb`: Asyncio Basics: a speed limit and a timeout (the same cells as a plain script: `Asyncio_Basics__a_speed_limit_and_a_timeout.py`)
 - `Python_Course_12_4__Asyncio_Basics__Part_2_of_3.ipynb`: Python Course 12.4: Asyncio Basics (Part 2 of 3) (the same cells as a plain script: `Python_Course_12_4__Asyncio_Basics__Part_2_of_3.py`)
+
+## Examples
+
+- `example_async_limiter.py`: a small example of a new function the video showed (run it: `python example_async_limiter.py`).
 
 ## Python files
 
