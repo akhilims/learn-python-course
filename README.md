@@ -142,6 +142,7 @@ Each lesson has its own folder with the code shown in the video: the notebook (`
 | 12.2 | Python Course 12.2 Polars, the fast DataFrame - with_columns, lazy queries and narwhals | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_2__Polars__the_Fast_Table_in_Python) |
 | 12.3 | Python Course 12.3 Text and dates in pandas - messy station names and rapidfuzz (Part 1); ride times as text to minutes (Part 2); dates, time zones and resample (Part 3) | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_3__Messy_Names__Part_1_of_3) |
 | 12.4 | Python Course 12.4 Asyncio basics - async, await and gather with a stopwatch (Part 1); twelve real pages at once with httpx (Part 2); a speed limit with aiolimiter and a timeout (Part 3) | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_4__Asyncio_Basics__Part_1_of_3) |
+| 12.5 | Python Course 12.5 Daily Pipeline (mini project) - fetch live bike data (Part 1); clean it with pandas and save Parquet (Part 2); check it with pandera (Part 3); e-mail the report (Part 4); one command, every day with Task Scheduler (Part 5). Each part has its own folder with every file it needs | [open folder](Module%2012%20-%20Data%20at%20scale%20and%20automation/Python_Course_12_5__Daily_Pipeline__Part_1_of_5) |
 
 Lessons 12.1 to 12.3 use one data file: unzip `rides_may.zip` (in the Module 12 folder) into the lesson folder. Powered by TfL Open Data.
 
